@@ -2,9 +2,9 @@
 
 [![Plugin Validation](https://github.com/therogueroadmap/qa-flutter-plugin/actions/workflows/validate-plugin.yml/badge.svg)](https://github.com/therogueroadmap/qa-flutter-plugin/actions/workflows/validate-plugin.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.6.3-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.6.4-blue.svg)](CHANGELOG.md)
 
-> **Status: Under construction.** Current version: 1.6.3. I am still exploring and refining this plugin, so expect rough edges and changes between versions.
+> **Status: Under construction.** Current version: 1.6.4. I am still exploring and refining this plugin, so expect rough edges and changes between versions.
 
 A QA plugin for Flutter projects that I am building to cover the full testing pyramid (unit/widget/state, integration/E2E, stability) across Android and Web. It has a **self-learning autonomous orchestrator** that brings up the backend, boots the device, applies known environment fixes automatically, runs tests, emits an actionable report plus a JSON artifact, and tears everything down. I designed it as a pre-release stability gate.
 
