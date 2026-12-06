@@ -7,6 +7,8 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+## [1.6.4] — 2026-12-05
+
 ### Added
 - Plugin icon (`.claude-plugin/icon.png`).
 

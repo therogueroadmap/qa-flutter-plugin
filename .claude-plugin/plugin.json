@@ -1,7 +1,7 @@
 {
   "name": "qa-flutter",
   "description": "QA orchestration for Flutter — full testing pyramid (unit/widget/state → integration/E2E → stability → release gate) with autonomous lifecycle (backend bootstrap, device boot, tests, teardown) for Android (flutter_drive default, Appium opt-in) and Web.",
-  "version": "1.6.3",
+  "version": "1.6.4",
   "author": {
     "name": "José R. Pérez Sandó",
     "email": "contact@therogueroadmap.com"
